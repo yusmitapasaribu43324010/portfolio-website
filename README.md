@@ -6,7 +6,7 @@ Personal portfolio website to showcase my profile, skills, and projects.
 HTML · CSS · JavaScript
 
 ## Live demo
-[[Open website](https://yusmitapasaribu43324010.github.io/portfolio-website/)](https://yusmitapasaribu43324010.github.io/portfolio-website/portofolio/)
+https://yusmitapasaribu43324010.github.io/portfolio-website/
 
 ## Author
 Yusmita Pasaribu, Computer Technology student at Institut Teknologi Del
