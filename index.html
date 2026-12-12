@@ -1,141 +1,154 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yusmita Pasaribu | Portofolio Business Analyst Intern</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yusmita Pasaribu | Web Developer dan IoT</title>
+<meta name="description" content="Portofolio Yusmita Pasaribu, mahasiswa D3 Teknologi Komputer Institut Teknologi Del. Pengembangan web, aplikasi web, perangkat lunak IoT, dan MySQL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#atas">Langsung ke isi halaman</a>
 
-  <!-- Menu atas -->
-  <header class="navbar">
-    <div class="container navbar-inner">
-      <a href="#atas" class="logo">Yusmita Pasaribu</a>
-      <nav>
-        <a href="#proses">Proses</a>
-        <a href="#tentang">Tentang</a>
-        <a href="#proyek">Proyek</a>
-        <a href="#kontak">Kontak</a>
-      </nav>
-    </div>
-  </header>
+<header class="navbar">
+  <div class="container navbar-inner">
+    <a href="#atas" class="logo">Yusmita Pasaribu</a>
+    <nav aria-label="Menu utama">
+      <a href="#keahlian">Keahlian</a>
+      <a href="#proyek">Proyek</a>
+      <a href="#proses">Cara kerja</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </div>
+</header>
 
-  <main id="atas">
+<main id="atas">
 
-    <!-- Bagian pembuka -->
-    <section class="hero">
-      <div class="container">
-        <p class="chip">Terbuka untuk magang Business Analyst mulai Februari 2027</p>
-        <h1>Kebutuhan yang jelas, solusi yang tepat.</h1>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="status">Terbuka untuk magang mulai Februari 2027</p>
+        <h1>Membangun web, belajar menghubungkannya dengan perangkat.</h1>
         <p class="lead">
-          Saya Yusmita Pasaribu, mahasiswa D3 Teknologi Komputer Institut
-          Teknologi Del. Saya memetakan masalah bisnis dan menuangkannya
-          menjadi dokumentasi yang rapi dan mudah dipahami oleh pengguna
-          maupun tim teknis.
+          Saya Yusmita Pasaribu, mahasiswa D3 Teknologi Komputer di Institut
+          Teknologi Del. Saya membuat aplikasi web, mengelola datanya dengan
+          MySQL, dan tertarik pada perangkat lunak IoT.
         </p>
         <a class="btn btn-main" href="#proyek">Lihat proyek saya</a>
         <a class="btn btn-alt" href="#kontak">Hubungi saya</a>
       </div>
-    </section>
 
-    <!-- Cara kerja (interaktif, isinya diatur di script.js) -->
-    <section id="proses">
-      <div class="container">
-        <h2>Cara saya bekerja</h2>
-        <div class="tabs">
-          <button class="tab active" data-i="0">1. Gali</button>
-          <button class="tab" data-i="1">2. Analisis</button>
-          <button class="tab" data-i="2">3. Rancang</button>
-          <button class="tab" data-i="3">4. Validasi</button>
+      <aside class="profil" aria-label="Profil singkat">
+        <h2>Profil singkat</h2>
+        <dl>
+          <dt>Kampus</dt>
+          <dd>Institut Teknologi Del</dd>
+          <dt>Program studi</dt>
+          <dd>D3 Teknologi Komputer, perkiraan lulus September 2027</dd>
+          <dt>Fokus</dt>
+          <dd>Pengembangan web, aplikasi web, perangkat lunak IoT, MySQL</dd>
+          <dt>Lokasi</dt>
+          <dd>Medan, Sumatera Utara</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section id="keahlian" class="alt">
+    <div class="container">
+      <h2 class="title">Yang saya kerjakan</h2>
+      <p>
+        Saya senang membuat sesuatu yang bisa dipakai langsung, dari halaman
+        web sampai alur data di belakangnya, dan terus berlatih lewat proyek
+        kuliah maupun proyek pribadi.
+      </p>
+      <div class="skills">
+        <div class="skill">
+          <h3>Pengembangan web</h3>
+          <p>HTML, CSS, dan JavaScript untuk halaman yang responsif dan mudah dibaca.</p>
         </div>
-        <div class="panel" id="panel"></div>
-      </div>
-    </section>
-
-    <!-- Tentang -->
-    <section id="tentang">
-      <div class="container">
-        <h2>Tentang saya</h2>
-        <p>
-          Saya senang menjadi penghubung antara orang yang punya masalah dan
-          orang yang membangun solusinya. Lewat proyek kuliah, saya terbiasa
-          mengumpulkan kebutuhan pengguna, menyusun use case, menggambar alur
-          proses, dan merancang basis data. Lewat magang, saya ingin belajar
-          bagaimana analisis dilakukan pada proyek sungguhan.
-        </p>
-        <p>
-          <strong>Pendidikan:</strong> D3 Teknologi Komputer, Institut Teknologi Del,
-          Agustus 2024 sampai September 2027 (perkiraan lulus).
-        </p>
-
-        <div class="cards">
-          <div class="card">
-            <h3>Analisis</h3>
-            <p>Elisitasi kebutuhan, user story, use case, dokumen SRS</p>
-          </div>
-          <div class="card">
-            <h3>Pemodelan</h3>
-            <p>BPMN, UML, flowchart, ERD</p>
-          </div>
-          <div class="card">
-            <h3>Data</h3>
-            <p>SQL, Excel</p>
-          </div>
+        <div class="skill">
+          <h3>Aplikasi web</h3>
+          <p>Merancang halaman, alur pengguna, dan penyimpanan data untuk aplikasi sederhana.</p>
+        </div>
+        <div class="skill">
+          <h3>Perangkat lunak IoT</h3>
+          <p>Mengolah dan menampilkan data dari perangkat agar mudah dipantau.</p>
+        </div>
+        <div class="skill">
+          <h3>Basis data</h3>
+          <p>MySQL: merancang tabel, menulis query, dan menjaga data tetap rapi.</p>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- Proyek: ganti isi dengan proyekmu yang sebenarnya -->
-    <section id="proyek">
-      <div class="container">
-        <h2>Proyek pilihan</h2>
+  <section id="proyek">
+    <div class="container">
+      <h2 class="title">Proyek pilihan</h2>
 
-        <details class="proyek" open>
-          <summary>[Nama Proyek 1]</summary>
-          <p><strong>Masalah:</strong> [Masalah apa yang ingin diselesaikan.]</p>
-          <p><strong>Peran:</strong> [Apa yang kamu kerjakan secara spesifik.]</p>
-          <p><strong>Proses:</strong> [Wawancara, pemetaan proses, use case, ERD, dan sebagainya.]</p>
-          <p><strong>Hasil:</strong> [Dokumen, aplikasi, atau dampak yang dihasilkan.]</p>
-        </details>
+      <details class="proyek" open>
+        <summary>Website portofolio pribadi</summary>
+        <p><strong>Tujuan:</strong> Menampilkan profil, keahlian, dan proyek saya dalam satu halaman yang mudah dibuka.</p>
+        <p><strong>Teknologi:</strong> HTML, CSS, JavaScript, dan Git untuk pengelolaan kode.</p>
+        <p><strong>Hasil:</strong> Website aktif di GitHub Pages. <a href="https://github.com/yusmitapasaribu43324010/portfolio-website" target="_blank" rel="noopener">Lihat kodenya di GitHub</a>.</p>
+      </details>
 
-        <details class="proyek">
-          <summary>[Nama Proyek 2]</summary>
-          <p><strong>Masalah:</strong> [...]</p>
-          <p><strong>Peran:</strong> [...]</p>
-          <p><strong>Proses:</strong> [...]</p>
-          <p><strong>Hasil:</strong> [...]</p>
-        </details>
+      <!--
+        Untuk menambah proyek, salin blok di bawah ini, hapus tanda komentar,
+        lalu isi dengan proyek asli Anda.
 
-        <details class="proyek">
-          <summary>[Nama Proyek 3]</summary>
-          <p><strong>Masalah:</strong> [...]</p>
-          <p><strong>Peran:</strong> [...]</p>
-          <p><strong>Proses:</strong> [...]</p>
-          <p><strong>Hasil:</strong> [...]</p>
-        </details>
+      <details class="proyek">
+        <summary>Nama proyek</summary>
+        <p><strong>Masalah:</strong> ...</p>
+        <p><strong>Peran saya:</strong> ...</p>
+        <p><strong>Teknologi:</strong> ...</p>
+        <p><strong>Hasil:</strong> ... <a href="LINK-REPOSITORY" target="_blank" rel="noopener">Lihat di GitHub</a></p>
+      </details>
+      -->
+
+      <p class="more">
+        Proyek lainnya akan saya tambahkan di
+        <a href="https://github.com/yusmitapasaribu43324010" target="_blank" rel="noopener">GitHub saya</a>.
+      </p>
+    </div>
+  </section>
+
+  <section id="proses" class="alt">
+    <div class="container">
+      <h2 class="title">Cara saya bekerja</h2>
+      <div class="tabs" role="tablist" aria-label="Tahapan kerja">
+        <button class="tab" role="tab" id="t0" aria-selected="true" aria-controls="panel" data-i="0">1. Rancang</button>
+        <button class="tab" role="tab" id="t1" aria-selected="false" aria-controls="panel" data-i="1">2. Bangun</button>
+        <button class="tab" role="tab" id="t2" aria-selected="false" aria-controls="panel" data-i="2">3. Hubungkan</button>
+        <button class="tab" role="tab" id="t3" aria-selected="false" aria-controls="panel" data-i="3">4. Uji</button>
       </div>
-    </section>
+      <div class="panel" id="panel" role="tabpanel" aria-labelledby="t0"></div>
+    </div>
+  </section>
 
-    <!-- Kontak -->
-    <section id="kontak">
-      <div class="container">
-        <h2>Mari bicara tentang magang</h2>
-        <p>
-          Saya tersedia untuk magang mulai Februari 2027 dan siap belajar
-          cepat sejak hari pertama. Kirim pesan, saya balas secepatnya.
-        </p>
-        <a class="btn btn-main" href="mailto:yusmitapasaribu45@gmail.com">yusmitapasaribu45@gmail.com</a>
-        <a class="btn btn-alt" href="https://www.linkedin.com/in/yusmita-pasaribu-4474b4407/" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
-    </section>
+  <section id="kontak">
+    <div class="container">
+      <h2 class="title">Mari bicara tentang magang</h2>
+      <p>
+        Saya tersedia untuk magang mulai Februari 2027 dan siap belajar cepat
+        sejak hari pertama. Kirim pesan, saya balas secepatnya.
+      </p>
+      <a class="btn btn-main" href="mailto:yusmitapasaribu45@gmail.com">Kirim email</a>
+      <a class="btn btn-alt" href="https://www.linkedin.com/in/yusmita-pasaribu-4474b4407/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-alt" href="https://github.com/yusmitapasaribu43324010" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
 
-  </main>
+</main>
 
-  <footer>
-    <div class="container">© 2026 Yusmita Pasaribu. Institut Teknologi Del.</div>
-  </footer>
+<footer>
+  <div class="container">© 2026 Yusmita Pasaribu, Institut Teknologi Del.</div>
+</footer>
 
-  <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
